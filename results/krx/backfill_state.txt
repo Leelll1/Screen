@@ -1,5 +1,5 @@
-as_of=2026-12-04T11:03:41+00:00
-bas_dd=20261203
+as_of=2026-12-04T21:23:50+00:00
+bas_dd=20261204
 target=245
 complete_rows=143
 vkospi_rows=144
