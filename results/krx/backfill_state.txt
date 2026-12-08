@@ -1,8 +1,8 @@
-as_of=2026-12-07T16:31:04+00:00
+as_of=2026-12-08T02:49:02+00:00
 bas_dd=20261207
 target=245
-complete_rows=144
-vkospi_rows=145
+complete_rows=145
+vkospi_rows=146
 pending_targets=5
 filled_this_run=0
 dead_holiday=0
