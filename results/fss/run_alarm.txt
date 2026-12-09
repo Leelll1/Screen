@@ -1,6 +1,6 @@
-2026-12-09 15:46 KST  fss_fetch.py 수집 알람 — 2건
+2026-12-10 03:35 KST  fss_fetch.py 수집 알람 — 2건
 
+  getETFPriceInfo code=EXC HTTPError: HTTP Error 400: Bad Request rows=0 basDt=20261209 page=1 실패 — 이 날짜는 쓰지 않는다
   getETFPriceInfo code=EXC HTTPError: HTTP Error 400: Bad Request rows=0 basDt=20261208 page=1 실패 — 이 날짜는 쓰지 않는다
-  getETFPriceInfo code=EXC HTTPError: HTTP Error 400: Bad Request rows=0 basDt=20261207 page=1 실패 — 이 날짜는 쓰지 않는다
 
 인증 오류(30·SERVICE_KEY)면 포털 키·신청 기간을, 타임아웃이면 러너 경로를, PARTIAL 이면 응답 명세 변경을 본다.
