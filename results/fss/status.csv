@@ -1,8 +1,8 @@
 op,code,rows,note,run_at_kst
-getGrantingOfCreditBalanceInfo,00,420,total=1242 최신=20261208 정렬=최신순 페이지=1 경계버림=20250324,2026-12-11 05:26
-getSecuritiesMarketTotalCapitalInfo,00,420,total=1255 최신=20261208 정렬=최신순 페이지=1 경계버림=20250324,2026-12-11 05:26
-getCMAStatus,00,420,total=15060 최신=20261208 정렬=최신순 페이지=6 경계버림=20250324,2026-12-11 05:26
-getCMAStatus:합계행,-,419,날짜 419개 중 합계행 사용 419개,2026-12-11 05:26
-getETFPriceInfo,EXC HTTPError: HTTP Error 400: Bad Request,0,basDt=20261210 page=1 실패 — 이 날짜는 쓰지 않는다,2026-12-11 05:26
-getETFPriceInfo,EXC HTTPError: HTTP Error 400: Bad Request,0,basDt=20261209 page=1 실패 — 이 날짜는 쓰지 않는다,2026-12-11 05:26
-ETF백필,-,0,대상 0일 중 0일 채움 · 남은 빈 날짜 2일 · 건너뛰기 1일 · 중단(최신일 조회가 연속 실패),2026-12-11 05:26
+getGrantingOfCreditBalanceInfo,00,420,total=1243 최신=20261209 정렬=최신순 페이지=1 경계버림=20250325,2026-12-11 15:25
+getSecuritiesMarketTotalCapitalInfo,00,420,total=1256 최신=20261209 정렬=최신순 페이지=1 경계버림=20250325,2026-12-11 15:25
+getCMAStatus,00,420,total=15072 최신=20261209 정렬=최신순 페이지=6 경계버림=20250325,2026-12-11 15:25
+getCMAStatus:합계행,-,419,날짜 419개 중 합계행 사용 419개,2026-12-11 15:25
+getETFPriceInfo,EXC HTTPError: HTTP Error 400: Bad Request,0,basDt=20261210 page=1 실패 — 이 날짜는 쓰지 않는다,2026-12-11 15:25
+getETFPriceInfo,EXC HTTPError: HTTP Error 400: Bad Request,0,basDt=20261209 page=1 실패 — 이 날짜는 쓰지 않는다,2026-12-11 15:25
+ETF백필,-,0,대상 0일 중 0일 채움 · 남은 빈 날짜 2일 · 건너뛰기 1일 · 중단(최신일 조회가 연속 실패),2026-12-11 15:25
