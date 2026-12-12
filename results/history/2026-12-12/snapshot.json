@@ -1,0 +1,47 @@
+{
+ "run_date": "2026-12-12",
+ "quarter": "CY2026Q3",
+ "prior": "CY2025Q3",
+ "fetch_failures": [],
+ "duration_filtered": [
+  "RevenueFromContractWithCustomerExcludingAssessedTax@CY2026Q3:7",
+  "Revenues@CY2026Q3:6",
+  "RevenueFromContractWithCustomerIncludingAssessedTax@CY2026Q3:1",
+  "RevenueFromContractWithCustomerExcludingAssessedTax@CY2025Q3:14",
+  "Revenues@CY2025Q3:7",
+  "RevenueFromContractWithCustomerIncludingAssessedTax@CY2025Q3:1",
+  "OperatingIncomeLoss@CY2026Q3:13",
+  "OperatingIncomeLoss@CY2025Q3:56",
+  "NetIncomeLoss@CY2026Q3:18",
+  "NetIncomeLoss@CY2025Q3:59"
+ ],
+ "density_guard": {
+  "checked": true,
+  "alert": false,
+  "prior_run_date": "2026-12-05",
+  "detail": [],
+  "blocking_detail": []
+ },
+ "coverage_rev_cur": {
+  "RevenueFromContractWithCustomerExcludingAssessedTax": 2274,
+  "Revenues": 1583,
+  "RevenueFromContractWithCustomerIncludingAssessedTax": 444
+ },
+ "coverage_rev_prior": {
+  "RevenueFromContractWithCustomerExcludingAssessedTax": 2546,
+  "Revenues": 1933,
+  "RevenueFromContractWithCustomerIncludingAssessedTax": 547
+ },
+ "n_rev_merged": 3696,
+ "n_op": 3891,
+ "n_ni": 4850,
+ "n_universe": 2077,
+ "n_pool": 417,
+ "params": {
+  "min_rev": "20M",
+  "min_op": "3M",
+  "s1": "yoy>=30% & opg>=40%",
+  "s2": "op turn, op>=3M",
+  "s3": "dm>=7pp"
+ }
+}
