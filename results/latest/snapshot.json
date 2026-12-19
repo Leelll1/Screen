@@ -1,5 +1,5 @@
 {
- "run_date": "2026-12-12",
+ "run_date": "2026-12-19",
  "quarter": "CY2026Q3",
  "prior": "CY2025Q3",
  "fetch_failures": [],
@@ -11,32 +11,32 @@
   "Revenues@CY2025Q3:7",
   "RevenueFromContractWithCustomerIncludingAssessedTax@CY2025Q3:1",
   "OperatingIncomeLoss@CY2026Q3:13",
-  "OperatingIncomeLoss@CY2025Q3:56",
+  "OperatingIncomeLoss@CY2025Q3:57",
   "NetIncomeLoss@CY2026Q3:18",
-  "NetIncomeLoss@CY2025Q3:59"
+  "NetIncomeLoss@CY2025Q3:60"
  ],
  "density_guard": {
   "checked": true,
   "alert": false,
-  "prior_run_date": "2026-12-05",
+  "prior_run_date": "2026-12-12",
   "detail": [],
   "blocking_detail": []
  },
  "coverage_rev_cur": {
-  "RevenueFromContractWithCustomerExcludingAssessedTax": 2274,
-  "Revenues": 1583,
-  "RevenueFromContractWithCustomerIncludingAssessedTax": 444
+  "RevenueFromContractWithCustomerExcludingAssessedTax": 2289,
+  "Revenues": 1602,
+  "RevenueFromContractWithCustomerIncludingAssessedTax": 449
  },
  "coverage_rev_prior": {
-  "RevenueFromContractWithCustomerExcludingAssessedTax": 2546,
-  "Revenues": 1933,
-  "RevenueFromContractWithCustomerIncludingAssessedTax": 547
+  "RevenueFromContractWithCustomerExcludingAssessedTax": 2547,
+  "Revenues": 1936,
+  "RevenueFromContractWithCustomerIncludingAssessedTax": 548
  },
- "n_rev_merged": 3696,
- "n_op": 3891,
- "n_ni": 4850,
- "n_universe": 2077,
- "n_pool": 417,
+ "n_rev_merged": 3730,
+ "n_op": 3931,
+ "n_ni": 4894,
+ "n_universe": 2084,
+ "n_pool": 419,
  "params": {
   "min_rev": "20M",
   "min_op": "3M",
