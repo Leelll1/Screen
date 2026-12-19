@@ -1,4 +1,4 @@
-2026-12-19 03:00 KST  fss_fetch.py 수집 알람 — 3건
+2026-12-19 10:19 KST  fss_fetch.py 수집 알람 — 3건
 
   getETFPriceInfo code=EXC HTTPError: HTTP Error 400: Bad Request rows=0 basDt=20261218 page=1 실패 — 이 날짜는 쓰지 않는다
   getETFPriceInfo code=EXC HTTPError: HTTP Error 400: Bad Request rows=0 basDt=20261217 page=1 실패 — 이 날짜는 쓰지 않는다
