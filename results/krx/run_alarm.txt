@@ -1,0 +1,56 @@
+2026-12-24T12:00:50+00:00  basDd=20261223  실패 52건 · 부분응답 0건 / 호출 52건
+
+  sto/stk_bydd_trd (유가증권 일별매매) 20261223: HTTP 403
+  sto/ksq_bydd_trd (코스닥 일별매매) 20261223: HTTP 403
+  sto/knx_bydd_trd (코넥스 일별매매) 20261223: HTTP 403
+  idx/krx_dd_trd (KRX 지수) 20261223: HTTP 403
+  idx/kospi_dd_trd (KOSPI 지수) 20261223: HTTP 403
+  idx/kosdaq_dd_trd (KOSDAQ 지수) 20261223: HTTP 403
+  idx/bon_dd_trd (채권지수) 20261223: HTTP 403
+  idx/drvprod_dd_trd (파생상품지수(V-KOSPI 포함)) 20261223: HTTP 403
+  etp/etf_bydd_trd (ETF 일별매매) 20261223: HTTP 403
+  etp/etn_bydd_trd (ETN 일별매매) 20261223: HTTP 403
+  bon/kts_bydd_trd (국채전문유통시장) 20261223: HTTP 403
+  bon/bnd_bydd_trd (일반채권시장) 20261223: HTTP 403
+  drv/fut_bydd_trd (선물(주식선물外)) 20261223: HTTP 403
+  drv/opt_bydd_trd (옵션(주식옵션外)) 20261223: HTTP 403
+  gen/gold_bydd_trd (금시장) 20261223: HTTP 403
+  gen/oil_bydd_trd (석유시장) 20261223: HTTP 403
+  gen/ets_bydd_trd (배출권시장) 20261223: HTTP 403
+  sto/stk_bydd_trd (유가증권 일별매매) 20261009: HTTP 403
+  sto/ksq_bydd_trd (코스닥 일별매매) 20261009: HTTP 403
+  idx/kospi_dd_trd (KOSPI 지수) 20261009: HTTP 403
+  idx/kosdaq_dd_trd (KOSDAQ 지수) 20261009: HTTP 403
+  idx/drvprod_dd_trd (파생상품지수(V-KOSPI 포함)) 20261009: HTTP 403
+  etp/etf_bydd_trd (ETF 일별매매) 20261009: HTTP 403
+  drv/opt_bydd_trd (옵션(주식옵션外)) 20261009: HTTP 403
+  sto/stk_bydd_trd (유가증권 일별매매) 20261005: HTTP 403
+  sto/ksq_bydd_trd (코스닥 일별매매) 20261005: HTTP 403
+  idx/kospi_dd_trd (KOSPI 지수) 20261005: HTTP 403
+  idx/kosdaq_dd_trd (KOSDAQ 지수) 20261005: HTTP 403
+  idx/drvprod_dd_trd (파생상품지수(V-KOSPI 포함)) 20261005: HTTP 403
+  etp/etf_bydd_trd (ETF 일별매매) 20261005: HTTP 403
+  drv/opt_bydd_trd (옵션(주식옵션外)) 20261005: HTTP 403
+  sto/stk_bydd_trd (유가증권 일별매매) 20260925: HTTP 403
+  sto/ksq_bydd_trd (코스닥 일별매매) 20260925: HTTP 403
+  idx/kospi_dd_trd (KOSPI 지수) 20260925: HTTP 403
+  idx/kosdaq_dd_trd (KOSDAQ 지수) 20260925: HTTP 403
+  idx/drvprod_dd_trd (파생상품지수(V-KOSPI 포함)) 20260925: HTTP 403
+  etp/etf_bydd_trd (ETF 일별매매) 20260925: HTTP 403
+  drv/opt_bydd_trd (옵션(주식옵션外)) 20260925: HTTP 403
+  sto/stk_bydd_trd (유가증권 일별매매) 20260924: HTTP 403
+  sto/ksq_bydd_trd (코스닥 일별매매) 20260924: HTTP 403
+  idx/kospi_dd_trd (KOSPI 지수) 20260924: HTTP 403
+  idx/kosdaq_dd_trd (KOSDAQ 지수) 20260924: HTTP 403
+  idx/drvprod_dd_trd (파생상품지수(V-KOSPI 포함)) 20260924: HTTP 403
+  etp/etf_bydd_trd (ETF 일별매매) 20260924: HTTP 403
+  drv/opt_bydd_trd (옵션(주식옵션外)) 20260924: HTTP 403
+  sto/stk_bydd_trd (유가증권 일별매매) 20260817: HTTP 403
+  sto/ksq_bydd_trd (코스닥 일별매매) 20260817: HTTP 403
+  idx/kospi_dd_trd (KOSPI 지수) 20260817: HTTP 403
+  idx/kosdaq_dd_trd (KOSDAQ 지수) 20260817: HTTP 403
+  idx/drvprod_dd_trd (파생상품지수(V-KOSPI 포함)) 20260817: HTTP 403
+  etp/etf_bydd_trd (ETF 일별매매) 20260817: HTTP 403
+  drv/opt_bydd_trd (옵션(주식옵션外)) 20260817: HTTP 403
+
+401/403 이면 포털 서비스 신청·기간을, 그 밖이면 네트워크·명세 변경을 본다.
