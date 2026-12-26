@@ -1,9 +1,9 @@
 op,code,rows,note,run_at_kst
-getGrantingOfCreditBalanceInfo,EXC URLError: <urlopen error timed out>,0,page1 실패,2026-12-26 04:13
-NETWORK,DOWN,0,"연속 타임아웃 4회 — 포털 도달 불가로 판정, 남은 호출 생략. 같은 키가 다른 경로에서 동작하는지 확인할 것",2026-12-26 04:13
-getSecuritiesMarketTotalCapitalInfo,EXC URLError: <urlopen error timed out>,0,page1 실패,2026-12-26 04:13
-getCMAStatus,SKIP 포털 도달 불가(조기 중단),0,page1 실패,2026-12-26 04:13
-getETFPriceInfo,SKIP 포털 도달 불가(조기 중단),0,basDt=20261225 page=1 실패 — 이 날짜는 쓰지 않는다,2026-12-26 04:13
-getETFPriceInfo,SKIP 포털 도달 불가(조기 중단),0,basDt=20261224 page=1 실패 — 이 날짜는 쓰지 않는다,2026-12-26 04:13
-ETF백필,-,0,대상 0일 중 0일 채움 · 남은 빈 날짜 13일 · 건너뛰기 1일 · 중단(최신일 조회가 연속 실패),2026-12-26 04:13
-ETF신선도,STALE,13,ETF 최신 20261204 가 신용·증시자금 최신 20261223 보다 영업일 13일 뒤처졌다,2026-12-26 04:13
+getGrantingOfCreditBalanceInfo,00,420,total=1253 최신=20261223 정렬=최신순 페이지=1 경계버림=20250408,2026-12-26 11:21
+getSecuritiesMarketTotalCapitalInfo,00,420,total=1266 최신=20261223 정렬=최신순 페이지=1 경계버림=20250408,2026-12-26 11:21
+getCMAStatus,00,420,total=15192 최신=20261223 정렬=최신순 페이지=6 경계버림=20250408,2026-12-26 11:21
+getCMAStatus:합계행,-,419,날짜 419개 중 합계행 사용 419개,2026-12-26 11:21
+getETFPriceInfo,EXC HTTPError: HTTP Error 400: Bad Request,0,basDt=20261225 page=1 실패 — 이 날짜는 쓰지 않는다,2026-12-26 11:21
+getETFPriceInfo,EXC HTTPError: HTTP Error 400: Bad Request,0,basDt=20261224 page=1 실패 — 이 날짜는 쓰지 않는다,2026-12-26 11:21
+ETF백필,-,0,대상 0일 중 0일 채움 · 남은 빈 날짜 13일 · 건너뛰기 1일 · 중단(최신일 조회가 연속 실패),2026-12-26 11:21
+ETF신선도,STALE,13,ETF 최신 20261204 가 신용·증시자금 최신 20261223 보다 영업일 13일 뒤처졌다,2026-12-26 11:21
