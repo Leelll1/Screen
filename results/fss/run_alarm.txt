@@ -1,4 +1,4 @@
-2027-01-01 11:45 KST  fss_fetch.py 수집 알람 — 3건
+2027-01-01 22:18 KST  fss_fetch.py 수집 알람 — 3건
 
   getETFPriceInfo code=EXC HTTPError: HTTP Error 400: Bad Request rows=0 basDt=20261231 page=1 실패 — 이 날짜는 쓰지 않는다
   getETFPriceInfo code=EXC RemoteDisconnected: Remote end closed connection without response rows=0 basDt=20261230 page=1 실패 — 이 날짜는 쓰지 않는다
