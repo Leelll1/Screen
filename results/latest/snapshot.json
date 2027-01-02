@@ -1,5 +1,5 @@
 {
- "run_date": "2026-12-26",
+ "run_date": "2027-01-02",
  "quarter": "CY2026Q3",
  "prior": "CY2025Q3",
  "fetch_failures": [],
@@ -18,23 +18,23 @@
  "density_guard": {
   "checked": true,
   "alert": false,
-  "prior_run_date": "2026-12-19",
+  "prior_run_date": "2026-12-26",
   "detail": [],
   "blocking_detail": []
  },
  "coverage_rev_cur": {
-  "RevenueFromContractWithCustomerExcludingAssessedTax": 2296,
-  "Revenues": 1614,
+  "RevenueFromContractWithCustomerExcludingAssessedTax": 2298,
+  "Revenues": 1617,
   "RevenueFromContractWithCustomerIncludingAssessedTax": 449
  },
  "coverage_rev_prior": {
   "RevenueFromContractWithCustomerExcludingAssessedTax": 2549,
-  "Revenues": 1939,
-  "RevenueFromContractWithCustomerIncludingAssessedTax": 548
+  "Revenues": 1941,
+  "RevenueFromContractWithCustomerIncludingAssessedTax": 549
  },
- "n_rev_merged": 3749,
- "n_op": 3949,
- "n_ni": 4914,
+ "n_rev_merged": 3753,
+ "n_op": 3954,
+ "n_ni": 4921,
  "n_universe": 2086,
  "n_pool": 419,
  "params": {
